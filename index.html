@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Makanan Wujud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">FoodStore</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <h1>Makanan Lezat, Harga Bersahabat</h1>
+        <p>Pesan sekarang dan nikmati kelezatan setiap hari!</p>
+        <a href="#menu" class="btn">Lihat Menu</a>
+    </header>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2>Menu Kami</h2>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <img src="nasi goreng.jpg" alt="Nasi Goreng">
+                <h3>Nasi Goreng</h3>
+                <p>Lezat, gurih, dan penuh aroma khas.</p>
+                <span class="price">Rp 20.000</span>
+            </div>
+
+            <div class="menu-card">
+                <img src="ayam.jpg" alt="ayam geprek">
+                <h3>Ayam Geprek</h3>
+                <p>Pedasnya bikin nagih!</p>
+                <span class="price">Rp 18.000</span>
+            </div>
+
+            <div class="menu-card">
+                <img src="mie ayam.jfif" alt="Mie Ayam">
+                <h3>Mie Ayam</h3>
+                <p>Kenyal dan nikmat dengan topping melimpah.</p>
+                <span class="price">Rp 15.000</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <h2>Tentang Kami</h2>
+        <p>Kami menyediakan makanan berkualitas dengan bahan segar setiap hari.  
+        Siap menemani waktu makan Anda!</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <h2>Hubungi Kami</h2>
+        <p>Pesan via WhatsApp:</p>
+        <a href="https://wa.me/6281234567890" class="btn">Chat Sekarang</a>
+    </section>
+
+    <footer>
+        <p>© 2025 FoodStore. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
